@@ -28,6 +28,10 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 <a href="https://twitter.com/VadeSky123" target="_blank">
 <img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
 </a>  
+<a>
+<a href="https://t.me/avdsada23131dsadasd" target="_blank">
+<img src=https://img.shields.io/badge/telegram-%2370acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=telegram style="margin-bottom: 5px;" />
+</a>  
 </div>  
 
 ## Github Stats  
