@@ -33,7 +33,10 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 <img src=https://img.shields.io/badge/telegram-%2370acee.svg?&style=for-the-badge&logo=telegram&logoColor=white alt=telegram style="margin-bottom: 5px;" />
 </a>  
 <a href="https://coddy.tech/user/v4desky" target="_blank">
-<img src=https://img.shields.io/badge/coddy.tech-%23793.svg?&style=for-the-badge&logo=coddy&logoColor=white alt=telegram style="margin-bottom: 5px;" />
+<img src=https://img.shields.io/badge/coddy.tech-%130.svg?&style=for-the-badge&logo=coddy&logoColor=white alt=coddy style="margin-bottom: 5px;" />
+</a> 
+<a href="https://codeforces.com/profile/v4de" target="_blank">
+<img src=https://img.shields.io/badge/codeforces-%237505acee.svg?&style=for-the-badge&logo=codeforces&logoColor=white alt=codeforces style="margin-bottom: 5px;" />
 </a>  
 </div>  
 
