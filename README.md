@@ -42,7 +42,13 @@
 </div>  
 
 ## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=V4deSky&show_icons=true&count_private=true&hide_border=true&theme=dracula" align="center" /></div>  
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=V4deSky&show_icons=true&count_private=true&hide_border=true&theme=dracula" align="center" />
+
+![](https://komarev.com/ghpvc/?username=V4desky&color=blue)
+
+
+</div>  
+
 
 ## WakaTime Stats
 <div align="center">
