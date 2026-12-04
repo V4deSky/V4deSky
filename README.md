@@ -2,10 +2,11 @@
   <h1>Console.WriteLine("Hello World");</h1>
 </div>
 
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Vadesky
-
-
-*   🧠  I'm currently learning Unity
+<div align="center">
+  
+  [![GitHub Stats Terminal](https://github-stats-terminal-style-five.vercel.app/api/stats?username=V4desky&theme=dracula&headerStyle=windows&typingSpeed=77&hostname=github.com&commands=whoami%2Cneofetch%2Cuptime%2Cexit)](https://github.com/V4desky)
+  
+</div>
 
 ## My Skill Set  
 <div align="center">  
